@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "status_code": 200,
+  "data": {
+    "universalLogin": {
+      "status": false,
+      "videoTurturial": "https://youtube.com/shorts/r4X0lhgg36k?si=tRGdP14iw8FIDNCw",
+      "telegramLink": "https://telegram.me/studystark"
+    },
+    "homeActivity": {
+      "pw_book": {
+        "status": true,
+        "message": "PW Book is active"
+      },
+      "pw_ott": {
+        "status": true,
+        "message": "PW OTT is active"
+      },
+      "test_series_card": {
+        "status": false,
+        "message": "Test Series Card is active",
+        "testbatchesApi": "https://config.starkapi.top/batches.json?timestamp="
+      },
+      "pwBatches": {
+        "pwbatchesApi": "https://config.starkapi.top/batches.json?timestamp="
+      },
+      "PopularBatches": {
+        "PopularBatchesApi": "https://config.starkapi.top/popular-batches.json?timestamp="
+      },
+      "telegramCard": {
+        "status": true,
+        "name": "Join Telegram",
+        "joinLink": "https://telegram.me/studystark"
+      },
+      "whatsappCard": {
+        "status": true,
+        "name": "WhatsApp Channel",
+        "joinLink": "https://whatsapp.com/channel/0029Vb7phJILikgEjnTVsx34"
+      },
+      "telegramPopup": {
+        "status": true,
+        "name": "Join Telegram",
+        "massage": "Join our telegram channel stay updated",
+        "joinLink": "https://telegram.me/studystark"
+      },
+      "whatsappPopup": {
+        "status": false,
+        "name": "WhatsApp Channel",
+        "massage": "Join our whatsapp channel stay updated",
+        "joinLink": "https://whatsapp.com/channel/0029Vb7phJILikgEjnTVsx34"
+      },
+      "aiGuru": {
+        "status": true,
+        "massage": "ai guru is now enabled"
+      }
+    },
+    "batchDetailsActivity": {
+      "test_tab": {
+        "status": true,
+        "message": "Test Tab is active"
+      },
+      "infinity_learning": {
+        "status": true,
+        "message": "Infinity Learning is active"
+      },
+      "pw_community_tab": {
+        "status": true,
+        "message": "PW Community is active"
+      },
+      "live_class_section": {
+        "status": true,
+        "message": "Live Class Section is active"
+      }
+    },
+    "contentActivity": {
+      "dppquiz": {
+        "status": true,
+        "message": "DPP Quiz is active"
+      }
+    },
+    "playerActivity": {
+      "askAi": {
+        "status": true,
+        "message": "Ask ai is active"
+      },
+      "timeline": {
+        "status": true,
+        "message": "timeline is active"
+      },
+      "downloadVideo": {
+        "status": true,
+        "message": "downloadVideo is active"
+      },
+      "primaryApi": {
+        "Courses": {
+          "status": true,
+          "message": "api is active"
+        },
+        "Khazana": {
+          "status": true,
+          "message": "api is active"
+        },
+        "PiOtt": {
+          "status": true,
+          "message": "api is active"
+        }
+      },
+      "fallbackApi": {
+        "Courses": {
+          "status": true,
+          "message": "api is active"
+        },
+        "Khazana": {
+          "status": false,
+          "message": "api is active"
+        },
+        "PiOtt": {
+          "status": true,
+          "message": "api is active"
+        }
+      }
+    },
+    "loginActivity": {
+      "apiType": {
+        "penpencil": true,
+        "starkapi": false
+      },
+      "otpType": {
+        "digits": 6
+      }
+    },
+    "apiConfig": {
+      "baseUrl": "https://android.starkapi.top/secure/v1/"
+    }
+  }
+}
